@@ -159,16 +159,6 @@ def trajectory(pos):
         x = x_z
         y = y_z
 
-        
-
-
-    
-
-
-
-drag_begin = -100
-drag_delay = 100
-start_pos = 0
 held = False
 
 render()
